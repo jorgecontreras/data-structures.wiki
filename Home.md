@@ -1,1 +1,1 @@
-Welcome to the data-structures wiki!
+https://github.com/jorgecontreras/data-structures/wiki/Linked-Lists
