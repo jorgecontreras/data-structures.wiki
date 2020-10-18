@@ -6,4 +6,4 @@ A linked list is a sequential-access data structure used for storing ordered ele
 
 How to reverse a Linked List
 
-[Video](https://www.youtube.com/watch?v=pOraX0ebgmQ)
+[![Video](https://github.com/jorgecontreras/data-structures/blob/master/ll_video.png)](https://www.youtube.com/watch?v=pOraX0ebgmQ "Reverse Linked List")
